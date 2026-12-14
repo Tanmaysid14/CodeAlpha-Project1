@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery | CodeAlpha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Image Gallery</h1>
+    <p>Pick a category, then click any picture to view it.</p>
+  </header>
+
+  <main>
+    <nav class="filters" aria-label="Filter by category">
+      <button type="button" class="chip active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="chip" data-filter="nature" aria-pressed="false">Nature</button>
+      <button type="button" class="chip" data-filter="city" aria-pressed="false">City</button>
+      <button type="button" class="chip" data-filter="abstract" aria-pressed="false">Abstract</button>
+    </nav>
+
+    <section class="gallery">
+      <button type="button" class="card" data-category="nature">
+        <img src="images/nature-1.svg" alt="Mountain Sunrise" loading="lazy">
+        <span class="caption">Mountain Sunrise</span>
+      </button>
+      <button type="button" class="card" data-category="city">
+        <img src="images/city-1.svg" alt="Night Skyline" loading="lazy">
+        <span class="caption">Night Skyline</span>
+      </button>
+      <button type="button" class="card" data-category="abstract">
+        <img src="images/abstract-1.svg" alt="Colour Bubbles" loading="lazy">
+        <span class="caption">Colour Bubbles</span>
+      </button>
+      <button type="button" class="card" data-category="nature">
+        <img src="images/nature-2.svg" alt="Green Valley" loading="lazy">
+        <span class="caption">Green Valley</span>
+      </button>
+      <button type="button" class="card" data-category="city">
+        <img src="images/city-2.svg" alt="Evening Towers" loading="lazy">
+        <span class="caption">Evening Towers</span>
+      </button>
+      <button type="button" class="card" data-category="abstract">
+        <img src="images/abstract-2.svg" alt="Soft Waves" loading="lazy">
+        <span class="caption">Soft Waves</span>
+      </button>
+      <button type="button" class="card" data-category="nature">
+        <img src="images/nature-3.svg" alt="Desert Dusk" loading="lazy">
+        <span class="caption">Desert Dusk</span>
+      </button>
+      <button type="button" class="card" data-category="city">
+        <img src="images/city-3.svg" alt="Morning Downtown" loading="lazy">
+        <span class="caption">Morning Downtown</span>
+      </button>
+      <button type="button" class="card" data-category="abstract">
+        <img src="images/abstract-3.svg" alt="Neon Rings" loading="lazy">
+        <span class="caption">Neon Rings</span>
+      </button>
+    </section>
+  </main>
+
+  <dialog class="lightbox" aria-label="Image viewer">
+    <button type="button" class="control close" aria-label="Close">&times;</button>
+    <button type="button" class="control prev" aria-label="Previous image">&#10094;</button>
+
+    <figure>
+      <img class="lightbox-image" src="images/nature-1.svg" alt="">
+      <figcaption>
+        <span class="lightbox-title"></span>
+        <span class="lightbox-counter" aria-live="polite"></span>
+      </figcaption>
+    </figure>
+
+    <button type="button" class="control next" aria-label="Next image">&#10095;</button>
+
+    <div class="effects" role="group" aria-label="Image effects">
+      <button type="button" class="chip active" data-effect="none" aria-pressed="true">Original</button>
+      <button type="button" class="chip" data-effect="grayscale(100%)" aria-pressed="false">Grayscale</button>
+      <button type="button" class="chip" data-effect="sepia(80%)" aria-pressed="false">Sepia</button>
+      <button type="button" class="chip" data-effect="saturate(180%)" aria-pressed="false">Vivid</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
